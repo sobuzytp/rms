@@ -23,6 +23,3 @@ Without `SECRET_KEY`, a restart logs everyone out.
 ## API
 `/api/register/`, `/api/login/`, `/api/me/`, `/api/categories/`, `/api/foods/`, `/api/tables/`, `/api/customers/`,
 `/api/cart/`, `/api/orders/`, `/api/orders/:id/status/`, `/api/orders/:id/payment/`, `/api/dashboard/`
-
-## Screenshots
-Add images here.
